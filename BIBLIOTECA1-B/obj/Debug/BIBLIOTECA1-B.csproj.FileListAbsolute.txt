@@ -1,0 +1,6 @@
+C:\Users\UPN\Desktop\METODO 1-B\BIBLIOTECA1-B\obj\Debug\BIBLIOTECA1-B.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\METODO 1-B\BIBLIOTECA1-B\obj\Debug\BIBLIOTECA1-B.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\METODO 1-B\BIBLIOTECA1-B\bin\Debug\BIBLIOTECA1-B.dll
+C:\Users\UPN\Desktop\METODO 1-B\BIBLIOTECA1-B\bin\Debug\BIBLIOTECA1-B.pdb
+C:\Users\UPN\Desktop\METODO 1-B\BIBLIOTECA1-B\obj\Debug\BIBLIOTECA1-B.dll
+C:\Users\UPN\Desktop\METODO 1-B\BIBLIOTECA1-B\obj\Debug\BIBLIOTECA1-B.pdb
